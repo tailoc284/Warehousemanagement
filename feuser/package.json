@@ -1,0 +1,31 @@
+{
+  "name": "vongtailoc",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3001 --turbopack",
+    "build": "next build --turbopack",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@microsoft/signalr": "^10.0.0",
+    "axios": "^1.12.2",
+    "html2pdf.js": "^0.14.0",
+    "lucide-react": "^0.542.0",
+    "moment": "^2.30.1",
+    "next": "15.5.2",
+    "papaparse": "^5.5.3",
+    "qrcode.react": "^4.2.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-icons": "^5.5.0",
+    "react-qr-code": "^2.0.18",
+    "styled-jsx": "^5.1.7",
+    "swiper": "^11.2.10",
+    "vnpay": "^2.5.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "tailwindcss": "^4"
+  }
+}
